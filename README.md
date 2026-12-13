@@ -20,3 +20,7 @@ Play: `node serve.ts`, then open http://localhost:8080
 Hand in: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
 
 Built for the make.fun best turn-based tactics game bounty.
+
+[![make.fun bounty](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/mehrshad22020/tactics-game-makefun/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/mehrshad22020/tactics-game-makefun/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
